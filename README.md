@@ -2,19 +2,18 @@
 
 A simple Rock, Paper, Scissors game built in Python as part of my learning journey.
 
-## **Features**
+**Features** ⛏️
 
 * Play against the computer
 * Random computer choices
 * Clear game result (win, lose, or tie)
 * Simple and interactive terminal input
 
-## **Technologies**🛠️
-
+**Technologies**🛠️
 * Python
 * Random module
 
-## **How to run**▶️
+**How to run**▶️
 
 1. Clone the repository:
 
@@ -34,7 +33,7 @@ cd rock-paper-scissors-python
 python main.py
 ```
 
-## **Purpose**🎯
+**Purpose**🎯
 
 This project was created to practice:
 
@@ -42,5 +41,14 @@ This project was created to practice:
 * Conditional logic
 * Functions
 * User input handling
+  
+**Next steps:** 🪄
+
+I plan to keep improving this project. Some ideas:
+
+- Add input validation
+- Create a score system
+- Allow multiple rounds
+- Build a simple visual interface (frontend)
 
 ---
